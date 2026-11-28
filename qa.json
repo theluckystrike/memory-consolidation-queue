@@ -1,0 +1,60 @@
+[
+	{
+		"feature": "queue-modal",
+		"caption": "Review tagged #decision, #lesson, #fact, #preference, and #procedure bullets in one local triage queue.",
+		"note": "2026-11-27.md",
+		"commands": ["memory-consolidation-queue:open-consolidation-queue"],
+		"wait": 900,
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	},
+	{
+		"feature": "promoted-note",
+		"caption": "Promoted atomic memory note with structured YAML frontmatter and source wikilink provenance.",
+		"note": "2026-11-27.md",
+		"commands": ["memory-consolidation-queue:open-consolidation-queue"],
+		"eval": "setTimeout(() => { document.querySelector('.mcq-modal .mcq-card .mcq-promote-btn')?.click(); }, 350); setTimeout(() => { document.querySelector('.modal-close-button')?.click(); app.workspace.openLinkText('Memory/Use vault.process for all atomic markdown edits to preserve CRLF.md', ''); }, 900); void 0;",
+		"wait": 1500
+	},
+	{
+		"feature": "settings-panel",
+		"caption": "Configure inbox folders, memory root folder, default confidence, Pro duplicate threshold, and custom routing rules in Settings.",
+		"note": "2026-11-27.md",
+		"eval": "app.setting.open(); app.setting.openTabById('memory-consolidation-queue'); void 0;",
+		"wait": 800,
+		"after": "app.setting.close(); void 0;"
+	},
+	{
+		"feature": "what-pro-adds",
+		"caption": "Test batch duplicate detection, custom routing templates, digest logs, and atomic undo in What Pro adds.",
+		"note": "2026-11-27.md",
+		"commands": ["memory-consolidation-queue:what-pro-adds"],
+		"wait": 800,
+		"after": "document.querySelector('.modal-close-button')?.click()"
+	},
+	{
+		"feature": "demo",
+		"caption": "Open Memory Consolidation Queue, filter by memory type, and promote a tagged bullet into an atomic memory note.",
+		"frames": [
+			{
+				"note": "2026-11-27.md",
+				"hold": 900
+			},
+			{
+				"commands": ["memory-consolidation-queue:open-consolidation-queue"],
+				"hold": 1200
+			},
+			{
+				"eval": "document.querySelector('.mcq-modal button[data-filter=\"decision\"]')?.click();",
+				"hold": 1000
+			},
+			{
+				"eval": "document.querySelector('.mcq-modal button[data-filter=\"all\"]')?.click();",
+				"hold": 900
+			},
+			{
+				"eval": "document.querySelector('.mcq-modal .mcq-card .mcq-promote-btn')?.click();",
+				"hold": 1300
+			}
+		]
+	}
+]

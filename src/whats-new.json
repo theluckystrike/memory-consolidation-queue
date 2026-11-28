@@ -1,0 +1,20 @@
+{
+	"id": "memory-consolidation-queue",
+	"name": "Memory Consolidation Queue",
+	"version": "1.0.0",
+	"changes": [],
+	"tip": "Tag bullets in your daily notes or session logs with #decision, #lesson, #fact, #preference, or #procedure, then run Open triage queue to promote them into atomic memory notes.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Memory Consolidation Queue is one of over 170 small plugins that I make. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-schema-guard",
+			"name": "Vault Schema Guard",
+			"blurb": "Validate note frontmatter against folder and tag schemas before agents read your vault."
+		},
+		{
+			"id": "agent-prompt-templates",
+			"name": "Agent Prompt Templates",
+			"blurb": "Store and expand reusable AI agent prompt templates with vault variables."
+		}
+	]
+}

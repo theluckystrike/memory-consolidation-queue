@@ -1,0 +1,168 @@
+.mcq-modal .modal-content {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-3);
+}
+
+.mcq-header-bar {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-2-2);
+}
+
+.mcq-stats-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+	font-size: var(--font-ui-smaller);
+}
+
+.mcq-stat-pill {
+	padding: 2px var(--size-2-2);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	color: var(--text-normal);
+}
+
+.mcq-filter-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-1);
+}
+
+.mcq-filter-pill {
+	font-size: var(--font-ui-smaller);
+	padding: var(--size-2-1) var(--size-4-2);
+	border-radius: var(--radius-s);
+	border: 1px solid var(--background-modifier-border);
+	background: var(--background-secondary);
+	color: var(--text-normal);
+	cursor: pointer;
+}
+
+.mcq-filter-pill.is-active {
+	background: var(--interactive-accent);
+	border-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.mcq-batch-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-2-2);
+	padding: var(--size-2-2) var(--size-4-2);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+}
+
+.mcq-batch-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-2-2);
+}
+
+.mcq-queue-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+	max-height: 360px;
+	overflow-y: auto;
+	padding-right: var(--size-2-1);
+}
+
+.mcq-empty-state {
+	padding: var(--size-4-4);
+	text-align: center;
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	border: 1px dashed var(--background-modifier-border);
+	border-radius: var(--radius-s);
+}
+
+.mcq-card {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-2-2);
+	padding: var(--size-4-2);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+}
+
+.mcq-card-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-2-2);
+	flex-wrap: wrap;
+}
+
+.mcq-card-meta {
+	display: flex;
+	align-items: center;
+	gap: var(--size-2-2);
+	flex-wrap: wrap;
+}
+
+.mcq-type-badge {
+	font-size: var(--font-ui-smaller);
+	font-weight: var(--font-semibold);
+	padding: 1px var(--size-2-2);
+	border-radius: var(--radius-s);
+	background: var(--background-primary);
+	border: 1px solid var(--background-modifier-border);
+	color: var(--text-accent);
+}
+
+.mcq-source-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.mcq-dup-badge {
+	font-size: var(--font-ui-smaller);
+	padding: 1px var(--size-2-2);
+	border-radius: var(--radius-s);
+	border: 1px solid var(--text-warning);
+	color: var(--text-warning);
+	background: var(--background-primary);
+}
+
+.mcq-bullet-text {
+	margin: 0;
+	font-size: var(--font-ui-small);
+	color: var(--text-normal);
+	line-height: var(--line-height-normal);
+}
+
+.mcq-card-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--size-2-2);
+}
+
+.mcq-title-input {
+	flex: 1 1 200px;
+	min-width: 160px;
+}
+
+.mcq-confidence-select,
+.mcq-action-select {
+	flex: 0 1 auto;
+}
+
+.mcq-pro-card-wrap {
+	margin-top: var(--size-2-1);
+}
+
+.mcq-routing-textarea {
+	width: 100%;
+	min-height: 76px;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
